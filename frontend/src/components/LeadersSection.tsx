@@ -24,6 +24,7 @@ import rahiImg from "@/assets/Management/rahijain-e1752288328649.jpg";
 import ronakImg from "@/assets/Management/roank-nagda-new-scaled-e1752286971676.jpg";
 import viraagImg from "@/assets/Management/viraagpatni-e1752291960381.jpeg";
 import viralImg from "@/assets/Management/viralshah-e1752991409945.jpg";
+import vipulImg from "@/assets/Management/vipul-shah.jpeg";
 
 // --- DATA: BOARD OF DIRECTORS ---
 const boardMembers = [
@@ -89,13 +90,6 @@ const boardMembers = [
     email: "hitesh.jsot@gmail.com",
     phone: "+1 (416) 520-7427",
     image: hiteshImg,
-  },
-  {
-    name: "Vipul Shah",
-    role: "Ex-Officio",
-    image: null, 
-    email: "vipul.jsot@gmail.com",
-    phone: "+1 (416) 575-7598"
   }
 ];
 
@@ -184,6 +178,13 @@ const managementCommittee = [
     email: "viral.jsot@gmail.com",
     phone: "+1 (437) 777-2337",
     image: viralImg,
+  },
+  {
+    name: "Vipul Shah",
+    role: "Ex-Officio",
+    image: vipulImg, 
+    email: "vipul.jsot@gmail.com",
+    phone: "+1 (416) 575-7598"
   },
 ];
 
